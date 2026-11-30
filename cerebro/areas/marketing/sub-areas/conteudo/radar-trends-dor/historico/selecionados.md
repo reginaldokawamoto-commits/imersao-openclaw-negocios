@@ -29,3 +29,5 @@
 | 2026-11-24 | Neuralgia pós-herpética: a persistência da dor após o herpes merece plano, não banalização | 84 | Dor persistente não é destino | Aguardar revisão médica/editorial |
 | 2026-11-24 | Enxaqueca em revisão de alto impacto: atualização não deve virar atalho diagnóstico ou promessa de tecnologia | 80 | Investigação antes da conduta | Aguardar revisão médica/editorial |
 | 2026-11-27 | Analgesia pós-operatória: uma técnica pode compor o plano, mas não substitui indicação nem segurança | 79 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
+| 2026-11-30 | Alívio sintomático não deve encerrar a investigação quando a trajetória ainda pede explicação | 86 | Investigação antes da conduta | Aguardar revisão médica/editorial |
+| 2026-11-30 | Melhorar em alguns desfechos não garante que a incapacidade acompanhou | 81 | Autonomia na vida real | Aguardar revisão médica/editorial |

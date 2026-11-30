@@ -38,3 +38,6 @@
 | 2026-11-27 | Cannabidiol + beta-cariofileno para dor neuropática/inflamatória | Revisão baseada em cinco estudos exclusivamente em roedores; não há evidência clínica de eficácia ou segurança. |
 | 2026-11-27 | Terapia manipulativa osteopática para cefaleia cervicogênica | Edição impressa recente, mas ensaio publicado online em abril; sem fato científico novo na janela e com risco de recomendação prematura de técnica. |
 | 2026-11-27 | Quercetina para neuropatia diabética dolorosa | Estudo exclusivamente em modelo de rato; achados pré-clínicos não sustentam conteúdo terapêutico para pacientes. |
+| 2026-11-30 | Exercícios de controle motor versus força geral para lombalgia crônica inespecífica | Revisão de 10 ensaios com certeza muito baixa e resultados não robustos; repete sem evolução editorial suficiente o descarte sobre exercícios de core de 06/11. |
+| 2026-11-30 | Estimulação magnética periférica repetitiva para doenças degenerativas da coluna | Revisão de escopo com estudos pequenos, heterogêneos e de curto seguimento; não é padrão de cuidado e repete a linha de tecnologia em fase inicial. |
+| 2026-11-30 | Acupuntura auricular em veteranos com dor crônica e transtorno por uso de substâncias | Ensaio pequeno em população altamente específica, com controle em lista de espera e sem diferença em função relacionada à dor ou uso de substâncias. |
