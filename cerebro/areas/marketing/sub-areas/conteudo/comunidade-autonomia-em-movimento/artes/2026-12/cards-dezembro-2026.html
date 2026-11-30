@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cards — Comunidade MEV Dra. Lígia Toledo — Dezembro 2026</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f2e9;color:#1c4036;font-family:Georgia,serif}.card{width:1080px;height:1080px;position:relative;overflow:hidden;background:#f6f2e9}.photo{position:absolute;inset:0;background:url('capa-dezembro-2026.png') center/cover;opacity:.18;filter:saturate(.7)}.shape{position:absolute;border-radius:50%;opacity:.85}.a{width:430px;height:430px;left:-155px;top:-120px;background:#dce7d9}.b{width:330px;height:330px;right:-120px;bottom:-120px;background:#e7d5b5}.c{width:170px;height:170px;right:-50px;top:100px;background:#e9eddc}.panel{position:absolute;inset:90px;border:3px solid #bba97b;border-radius:52px;background:rgba(255,253,249,.92);padding:52px 36px 44px;display:flex;flex-direction:column}.brand{font-size:28px;font-weight:bold;letter-spacing:1px;color:#657868}.rule{border-top:2px solid #c4b58d;margin:23px 0 0}.title{font-size:72px;line-height:1.08;font-weight:bold;text-align:center;margin:auto 38px 24px}.subtitle{font-size:36px;line-height:1.22;color:#597064;text-align:center;margin:0 35px auto}.meta{font-size:27px;color:#657868;letter-spacing:.5px}.steps .title{font-size:59px;margin-top:64px;margin-bottom:34px}.step{font-size:31px;background:#edf2ed;border-radius:20px;padding:18px 30px;margin:10px 25px;color:#33453e}.dark{background:#194a3e}.dark .photo{opacity:.12}.dark .panel{background:rgba(31,82,68,.95);border-color:#cdbb7a}.dark .brand,.dark .meta{color:#dfca88}.dark .rule{border-color:#cdbb7a}.dark .title{color:#fffaf0}.dark .subtitle{color:#e4eadf}.dark .a{background:#1f5647}.dark .b{background:#2a654f}.dark .c{background:#245d4b}
+</style><body><main id="root"></main><script>
+const cards=[
+['01/12','ALIMENTAÇÃO','A escolha começa antes.','Planeje um apoio simples para o dia.','light'],
+['02/12','PRÁTICA GUIADA • ALIMENTAÇÃO','Dois minutos de presença.','Antes de uma refeição, faça uma pausa.','dark'],
+['03/12','ALIMENTAÇÃO','Facilite a próxima escolha.','O ambiente pode apoiar você.','light'],
+['04/12','ALIMENTAÇÃO','Convite não exige culpa.','Flexibilidade cabe na vida real.','dark'],
+['07/12','MANEJO DO ESTRESSE','Uma prioridade possível.','Não é fazer tudo. É escolher o próximo passo.','light'],
+['08/12','MANEJO DO ESTRESSE','Pausa também organiza.','Um intervalo pode clarear a próxima escolha.','dark'],
+['09/12','PRÁTICA GUIADA • ESTRESSE','Três respirações, um passo.','', 'steps',['Inspire sem pressa','Solte o ar devagar','Escolha um próximo passo possível']],
+['10/12','MANEJO DO ESTRESSE','Nomear já ajuda.','Perceba o que mais ocupa sua atenção.','light'],
+['11/12','MANEJO DO ESTRESSE','Um limite gentil.','Proteja algo que importa para você.','dark'],
+['14/12','CONEXÕES','Presença cabe no pequeno.','Um gesto simples também aproxima.','light'],
+['15/12','CONEXÕES','Combinar ajuda mais.','Uma conversa clara pode aliviar o dia.','dark'],
+['16/12','PRÁTICA GUIADA • CONEXÕES','Uma pergunta aproxima.','Escute sem preparar a resposta.','steps',['Faça uma pergunta simples','Ouça a resposta inteira','Reconheça o que foi compartilhado']],
+['17/12','CONEXÕES','Onde está seu apoio?','Reconhecer apoio também é cuidado.','light'],
+['18/12','CONEXÕES','Encontro do seu jeito.','Ajustar a presença também vale.','dark'],
+['21/12','ESCOLHAS CONSCIENTES','Volte ao próximo passo.','Retomar pode ser pequeno.','light'],
+['22/12','ESCOLHAS CONSCIENTES','O ambiente também decide.','Ajuste uma pista a seu favor.','dark'],
+['23/12','PRÁTICA GUIADA • ROTINA','Antes de sair: dois cuidados.','', 'steps',['Leve o que ajuda você','Combine um horário possível','Reserve uma pausa']],
+['24/12','ESCOLHAS CONSCIENTES','Um dia possível.','Gentileza também cabe hoje.','light'],
+['28/12','INTEGRAÇÃO','O que você sustentou?','Reconheça uma pequena continuidade.','dark'],
+['29/12','INTEGRAÇÃO','Leve um aprendizado.','Ajustar a estratégia não é desistir.','light'],
+['30/12','PRÁTICA GUIADA • INTEGRAÇÃO','Três coisas possíveis.','', 'steps',['Uma prática para manter','Uma barreira para antecipar','Um apoio para acionar']],
+['31/12','INTEGRAÇÃO','Próximo ano, próximo passo.','Começar pequeno ainda é começar.','dark']
+];
+const i=Math.max(0,Math.min(cards.length-1,Number(new URLSearchParams(location.search).get('card'))||0));const [date,pillar,title,sub,kind,steps]=cards[i];const isSteps=kind==='steps';document.getElementById('root').innerHTML=`<section class="card ${kind==='dark'?'dark':''} ${isSteps?'steps':''}"><i class="photo"></i><i class="shape a"></i><i class="shape b"></i><i class="shape c"></i><div class="panel"><div class="brand">COMUNIDADE MEV DRA LÍGIA TOLEDO</div><div class="rule"></div>${isSteps?`<div class="title">${title}</div>${steps.map((x,n)=>`<div class="step">${n+1}. ${x}</div>`).join('')}<div style="flex:1"></div>`:`<div class="title">${title}</div><div class="subtitle">${sub}</div>`}<div class="meta">${pillar} • ${date}</div></div></section>`;
+</script></body></html>
