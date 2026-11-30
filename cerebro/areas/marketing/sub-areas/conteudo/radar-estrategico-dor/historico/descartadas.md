@@ -2,6 +2,10 @@
 
 | Data | Candidata | Motivo |
 |---|---|---|
+| 2026-11-30 | Dor lombar associada a treino | Fonte de 07/07 fora das janelas de 30/90 dias e centrada em possível quadro agudo e dicas de exercício; não sustenta pauta de dor persistente. |
+| 2026-11-30 | Enxaqueca e busca por alívio durante crises | Fonte de 24/08 está fora da extensão de 90 dias, inclui recomendações anedóticas e repete eixo já selecionado sem confirmação recente independente. |
+| 2026-11-30 | Dor lombar persistente que limita atividade | Resultados de maio/janeiro estão fora da janela; não são sinal atual nem justificam repetir pauta lombar selecionada. |
+| 2026-11-30 | Dor lombar durante corrida | Fonte de janeiro está fora da janela e pede orientação de treino; não demonstra demanda nova de dor persistente. |
 | 2026-11-27 | Enxaqueca com aura e receio diante de crises recentes | Já avaliada em 21/11 e 24/11; potencialmente aguda e sobreposta à pauta de enxaqueca selecionada, sem confirmação independente nova. |
 | 2026-11-27 | Dor no joelho e expectativa de voltar a correr | Fontes de 18–19/11 seguem centradas em possível lesão/treino, sem trajetória persistente documentada nem confirmação independente; não induzir orientação individual ou promessa de retorno. |
 | 2026-11-27 | Dor persistente com exames sem explicação percebida | Conteúdo educativo, sem pergunta espontânea ou recorrência pública independente; já monitorado em 15/11 e 24/11. |
