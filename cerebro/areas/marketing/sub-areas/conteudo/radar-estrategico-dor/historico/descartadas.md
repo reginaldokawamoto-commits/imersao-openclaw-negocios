@@ -2,6 +2,7 @@
 
 | Data | Candidata | Motivo |
 |---|---|---|
+| 2026-12-03 | Fibromialgia e busca por manutenção de analgésico | Resultado de 01/12 removido, sem pergunta original verificável nem confirmação independente; caso individual centrado em medicação e possível contexto oncológico. Repete o eixo de dor difusa/fadiga já selecionado e não deve induzir orientação farmacológica. |
 | 2026-11-30 | Dor lombar associada a treino | Fonte de 07/07 fora das janelas de 30/90 dias e centrada em possível quadro agudo e dicas de exercício; não sustenta pauta de dor persistente. |
 | 2026-11-30 | Enxaqueca e busca por alívio durante crises | Fonte de 24/08 está fora da extensão de 90 dias, inclui recomendações anedóticas e repete eixo já selecionado sem confirmação recente independente. |
 | 2026-11-30 | Dor lombar persistente que limita atividade | Resultados de maio/janeiro estão fora da janela; não são sinal atual nem justificam repetir pauta lombar selecionada. |
