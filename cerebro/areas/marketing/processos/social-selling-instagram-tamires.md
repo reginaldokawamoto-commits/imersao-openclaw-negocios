@@ -161,6 +161,68 @@ No dia seguinte a cada publicação, registrar:
 
 Não comparar números isolados de formatos diferentes como se fossem equivalentes. O objetivo é observar padrões ao longo das semanas.
 
+## Controle de comentários — Instagram e TikTok
+
+### Objetivo
+
+Transformar comentários em uma fila acompanhável: saber o que foi respondido,
+o que está pendente, em quanto tempo a primeira resposta ocorreu e quais
+interações justificam relacionamento ou encaminhamento seguro. O objetivo não
+é responder tudo de forma automática, nem transformar comentário público em
+atendimento clínico.
+
+### Fonte e registro
+
+- Para o Instagram, a fonte operacional é a **Caixa de Entrada do Meta Business
+  Suite** da conta profissional vinculada à Dra. Lígia. Ela preserva autor,
+  post, horário do comentário e horário da resposta.
+- Para o TikTok, a fonte é a **Caixa de Entrada/central de comentários da conta
+  oficial**. A Tamires deve conferir os comentários diretamente na plataforma e
+  registrar a mesma trilha de acompanhamento; não usar automação para publicar
+  respostas.
+- Para cada comentário que exigir ação, registrar: link/post, data e hora de
+  entrada, categoria, responsável, ação tomada, data e hora da primeira
+  resposta, situação e próximo passo.
+- Acesso, filtros e exportações devem ser feitos na conta oficial; não usar
+  scraping de perfis ou automação para publicar respostas.
+
+### Triagem e SLA
+
+| Categoria | Ação | Prazo de primeira ação |
+|---|---|---|
+| Elogio, agradecimento ou interação simples | Responder de forma humana e contextual quando fizer sentido | 1 dia útil |
+| Pergunta administrativa, interesse em consulta ou pedido de contato | Acolher sem preço/diagnóstico público e encaminhar ao canal privado oficial | 2 horas úteis |
+| Pergunta clínica, relato de sintoma, exame, medicação ou urgência | Não orientar publicamente; orientar o canal privado ou urgência quando aplicável e escalar | Imediato na triagem |
+| Crítica, reclamação ou comentário sensível | Acolher, não discutir o caso em público, registrar e escalar ao responsável | 2 horas úteis |
+| Spam, fraude ou conteúdo ofensivo | Ocultar/restringir conforme política da conta e registrar motivo | Mesmo dia |
+
+O tempo de resposta é contado da publicação do comentário até a primeira ação
+adequada registrada. Comentários recebidos fora do horário comercial contam a
+partir das 9h do próximo dia útil.
+
+### Rotina da Tamires
+
+1. Conferir comentários e menções do Instagram e do TikTok na abertura do
+   expediente, no meio do dia e antes do encerramento.
+2. Classificar cada item em: respondido, encaminhado ao privado, pendente,
+   escalado ou moderado.
+3. Em comentários que sinalizem interesse legítimo, oferecer continuidade no
+   canal privado oficial; registrar a origem como comentário do post, sem
+   inferir condição clínica ou pressionar a pessoa.
+4. No fim do dia, zerar a fila vencida ou registrar motivo, responsável e
+   prazo de cada exceção.
+
+### Indicadores semanais para gestão
+
+- comentários recebidos, respondidos, pendentes e vencidos;
+- percentual respondido dentro do SLA;
+- tempo mediano até a primeira resposta;
+- volume por categoria e por publicação;
+- encaminhamentos ao privado e oportunidades de social selling, sem contar
+  como lead ou agendamento antes de haver consentimento e registro no CRM;
+- principais perguntas, elogios, objeções e situações escaladas;
+- itens sem resposta ou sem registro para revisão individual com a Tamires.
+
 ## Síntese semanal de insights
 
 Toda semana, a Tamires entrega uma leitura curta com:
@@ -171,6 +233,8 @@ Toda semana, a Tamires entrega uma leitura curta com:
 4. Perguntas/dúvidas do público que podem virar conteúdo ou FAQ.
 5. Duas sugestões objetivas de teste para a semana seguinte.
 6. Resultado da higienização: analisados, removidos, mantidos estratégicos, validações e interações Efeito Hyper.
+7. Controle de comentários: volume, SLA, tempo mediano de resposta, pendências,
+   encaminhamentos e aprendizados por tema/post.
 
 ## Escalonamento
 

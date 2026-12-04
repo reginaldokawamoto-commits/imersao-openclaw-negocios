@@ -25,6 +25,7 @@
 | Pós-procedimento e andamento administrativo | C | **E** | A por exceção | C/A clínica | Paola realiza contato e documentação do procedimento; sinal clínico vai à Dra. Lígia. |
 | Programa MEV, retornos e repescagem | **E** | I | A por regra/comercial | C/A clínica | Tamires acompanha adesão, agenda e status; conteúdo clínico depende de validação. |
 | Instagram de pacientes/Close Friends e relacionamento | **E** | I | A | C | Tamires executa lista autorizada, respeitando privacidade; não aborda perfil sem confirmação. |
+| Comentários e menções no Instagram e TikTok | **E** | I | A | C/A quando clínico | Tamires responde, registra e encaminha interações; não presta orientação clínica em ambiente público. |
 | Higienização de seguidores do Instagram | **E** | I | A | I | Tamires analisa manualmente até 50 perfis por dia antes de remover; preserva pacientes, contatos relevantes e perfis que exijam confirmação. |
 | Comunidade MEV — publicação operacional | **E** | C | A operacional | **A técnica** | Tamires publica somente material já aprovado; não produz/valida conteúdo médico. |
 | Conteúdo, mídia e fornecedores | I | I | **E/A operacional** | **A técnica/institucional** | Reginaldo conduz marketing; Dra. Lígia aprova temas médicos sensíveis. |
@@ -41,6 +42,7 @@
 - Fazer repescagem de pacientes a partir de lista validada.
 - Pesquisar perfis de pacientes ativos para Close Friends, com cuidado de privacidade.
 - Higienizar diariamente até **50 seguidores** do Instagram da Dra. Lígia: analisar cada perfil antes da remoção, confirmar que não é paciente nem contato relevante e remover somente os perfis inelegíveis.
+- Conferir e responder comentários e menções do **Instagram e TikTok**, registrando pendências, encaminhamentos ao privado e interações que precisem de escalonamento.
 - Operar o envio na Comunidade MEV após aprovação clínica/técnica e operacional.
 
 **Não deve ficar com Tamires**
