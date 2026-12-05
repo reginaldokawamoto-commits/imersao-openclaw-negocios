@@ -8,5 +8,13 @@
 - [ ] Vinagre
 - [ ] Água de coco
 - [ ] X14 para piso
+- [ ] Cebola
+- [ ] Salada pronta
+- [ ] Macarrão
+- [ ] Tomate pelado
+- [ ] Panettone
+- [ ] Pasta de dente
+- [ ] Sabonete
+- [ ] Sabão em barra de coco
 
-> Atualizado em 2026-10-29: vinagre, água de coco e X14 para piso adicionados por áudio do Reginaldo.
+> Atualizado em 2026-12-05: panettone, pasta de dente, sabonete e sabão em barra de coco adicionados por áudio do Reginaldo. Banana já constava na lista.
