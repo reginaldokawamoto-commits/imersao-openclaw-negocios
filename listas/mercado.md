@@ -16,5 +16,6 @@
 - [ ] Pasta de dente
 - [ ] Sabonete
 - [ ] Sabão em barra de coco
+- [ ] Detergente
 
-> Atualizado em 2026-12-05: panettone, pasta de dente, sabonete e sabão em barra de coco adicionados por áudio do Reginaldo. Banana já constava na lista.
+> Atualizado em 2026-12-05: panettone, pasta de dente, sabonete, sabão em barra de coco e detergente adicionados por áudio do Reginaldo. Banana já constava na lista.
