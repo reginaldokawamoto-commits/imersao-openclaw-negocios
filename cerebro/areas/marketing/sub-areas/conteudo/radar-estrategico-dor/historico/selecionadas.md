@@ -9,4 +9,4 @@
 | 2026-10-31 | Como organizar cuidado quando a dor persistente afeta sono, trabalho e vida social? | 86 | Selecionada |
 | 2026-10-31 | Dor no ombro persistente: quando reavaliar antes de acumular soluções? | 87 | Selecionada |
 
-> Atualizado em 03/12/2026: nenhuma nova pergunta foi adicionada, pois não houve três candidatas novas com evidência suficiente neste ciclo.
+> Atualizado em 06/12/2026: nenhuma nova pergunta foi adicionada, pois não houve três candidatas novas com evidência suficiente neste ciclo.
