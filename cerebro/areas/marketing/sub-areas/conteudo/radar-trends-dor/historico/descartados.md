@@ -44,3 +44,6 @@
 | 2026-12-03 | Tratamento manipulativo osteopático para lombalgia crônica | Edição de dezembro, mas publicação on-line em maio; poucos ensaios, horizonte de até seis semanas e sem avanço material no ciclo. Risco de promoção de técnica isolada. |
 | 2026-12-03 | “Arquétipos neurais” e dor crônica | Estudo de neuroimagem mecanístico, com amostras clínicas pequenas; hipótese não sustenta reduzir dor persistente a um “tipo de cérebro”. |
 | 2026-12-03 | Dor após fusão lombar e medo de movimento | Qualitativo e selecionado por cinésiofobia; não testa intervenção e repete pautas recentes de pós-operatório/movimento sem evolução material. |
+| 2026-12-06 | Óleo de cominho-preto versus duloxetina para neuropatia por oxaliplatina | Ensaio pequeno (56 pessoas), sem placebo e em população oncológica específica; alto risco de recomendar suplemento ou medicamento fora de avaliação individual. |
+| 2026-12-06 | Lisofosfolipídios bacterianos, dieta e hipersensibilidade visceral na SII | Estudo translacional com amostra humana pequena e modelo murino; hipótese mecanística, não base para dieta, teste de microbiota ou tratamento. |
+| 2026-12-06 | NAD+ e fenótipos de dor na endometriose | Revisão de escopo com evidência direta limitada e majoritariamente indireta; não sustenta suplemento, teste metabólico ou terapia. |

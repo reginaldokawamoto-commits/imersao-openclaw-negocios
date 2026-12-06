@@ -33,3 +33,6 @@
 | 2026-11-30 | Melhorar em alguns desfechos não garante que a incapacidade acompanhou | 81 | Autonomia na vida real | Aguardar revisão médica/editorial |
 | 2026-12-03 | Dor neuropática: questionário abre investigação, não fecha diagnóstico | 88 | Investigação antes da conduta | Aguardar revisão médica/editorial |
 | 2026-12-03 | Enxaqueca: incapacidade pode melhorar sem redução automática de dias ou intensidade | 88 | Autonomia na vida real | Aguardar revisão médica/editorial |
+| 2026-12-06 | Endometrioma no exame não responde sozinho pela dor pélvica | 90 | Investigação antes da conduta | Aguardar revisão médica/editorial |
+| 2026-12-06 | Artrose de quadril: benefício sem cirurgia precisa ser lido também pelo tempo | 86 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
+| 2026-12-06 | Ablação do nervo basivertebral: seleção rigorosa, não promessa para toda lombalgia | 84 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
