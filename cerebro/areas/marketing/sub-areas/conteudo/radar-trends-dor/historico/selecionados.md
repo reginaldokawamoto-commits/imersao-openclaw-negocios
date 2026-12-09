@@ -36,3 +36,4 @@
 | 2026-12-06 | Endometrioma no exame não responde sozinho pela dor pélvica | 90 | Investigação antes da conduta | Aguardar revisão médica/editorial |
 | 2026-12-06 | Artrose de quadril: benefício sem cirurgia precisa ser lido também pelo tempo | 86 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
 | 2026-12-06 | Ablação do nervo basivertebral: seleção rigorosa, não promessa para toda lombalgia | 84 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
+| 2026-12-09 | App para lombalgia: qualidade de vida pode mudar sem que dor e função acompanhem | 82 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |

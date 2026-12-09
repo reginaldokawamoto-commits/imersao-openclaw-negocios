@@ -47,3 +47,6 @@
 | 2026-12-06 | Óleo de cominho-preto versus duloxetina para neuropatia por oxaliplatina | Ensaio pequeno (56 pessoas), sem placebo e em população oncológica específica; alto risco de recomendar suplemento ou medicamento fora de avaliação individual. |
 | 2026-12-06 | Lisofosfolipídios bacterianos, dieta e hipersensibilidade visceral na SII | Estudo translacional com amostra humana pequena e modelo murino; hipótese mecanística, não base para dieta, teste de microbiota ou tratamento. |
 | 2026-12-06 | NAD+ e fenótipos de dor na endometriose | Revisão de escopo com evidência direta limitada e majoritariamente indireta; não sustenta suplemento, teste metabólico ou terapia. |
+| 2026-12-09 | Turigrobart para polineuropatia dolorosa idiopática | Registro de ensaio fase 2 sem resultados; não sustenta eficácia, segurança ou expectativa terapêutica pública. |
+| 2026-12-09 | Novos protocolos de técnicas para lombalgia e mapeamento digital da dor | Estudos em recrutamento/protocolo, sem resultados clínicos; não devem ser apresentados como inovação disponível. |
+| 2026-12-09 | Definições de dor crônica pós-cirúrgica em adolescentes | Estudo metodológico pediátrico, sem aplicabilidade editorial direta à persona atual. |
