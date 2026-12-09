@@ -2,6 +2,9 @@
 
 | Data | Candidata | Motivo |
 |---|---|---|
+| 2026-12-09 | Dor nas costas associada a longas horas sentado para estudar | Pergunta pública recente, porém situacional/possível sobrecarga postural, sem trajetória persistente, tentativas frustradas ou confirmação independente; não converter em lista de exercícios, ergonomia ou conduta individual. |
+| 2026-12-09 | Dor torácica/dorsal com sintomas associados | Relato individual com dor no peito, dormência e falta de ar; potencialmente grave e heterogêneo. Excluído do radar editorial: não induzir hipótese diagnóstica ou marketing a partir desse quadro. |
+| 2026-12-09 | Dor persistente na rotina de dezembro | Matéria editorial, não pergunta espontânea nem evidência de recorrência pública; sobrepõe-se ao eixo de lombar já selecionado. Pode servir apenas como contexto editorial, com revisão médico-científica. |
 | 2026-12-06 | Fibromialgia: experiência de investigação e convivência | Publicação recente em formato AMA, sem pergunta espontânea nem confirmação independente; relato individual e eixo de dor difusa/fadiga já selecionado. Não converter em diagnóstico, orientação ou promessa. |
 | 2026-12-03 | Fibromialgia e busca por manutenção de analgésico | Resultado de 01/12 removido, sem pergunta original verificável nem confirmação independente; caso individual centrado em medicação e possível contexto oncológico. Repete o eixo de dor difusa/fadiga já selecionado e não deve induzir orientação farmacológica. |
 | 2026-11-30 | Dor lombar associada a treino | Fonte de 07/07 fora das janelas de 30/90 dias e centrada em possível quadro agudo e dicas de exercício; não sustenta pauta de dor persistente. |
