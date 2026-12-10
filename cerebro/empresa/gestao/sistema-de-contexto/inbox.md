@@ -5,6 +5,7 @@
 | Data | Origem | Tipo | Resumo | Destino | Status |
 |---|---|---|---|---|---|
 | 2026-11-13 | Reginaldo — áudio | Decisão de processo | Implantar captura estruturada de contexto por áudio e curadoria dos grupos | Sistema de Contexto Executivo | Em implantação |
+| 2026-12-10 | Reginaldo — aprovação | Decisão de processo | Implantar fluxo Drive + Cérebro, sem migrar arquivos antigos nesta fase | `gestao/sistema-de-contexto/implantacao-drive.md` | Aguardando acesso ao Drive |
 
 ## Regras de uso
 
