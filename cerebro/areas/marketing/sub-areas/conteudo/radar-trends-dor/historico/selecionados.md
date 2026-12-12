@@ -37,3 +37,4 @@
 | 2026-12-06 | Artrose de quadril: benefício sem cirurgia precisa ser lido também pelo tempo | 86 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
 | 2026-12-06 | Ablação do nervo basivertebral: seleção rigorosa, não promessa para toda lombalgia | 84 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
 | 2026-12-09 | App para lombalgia: qualidade de vida pode mudar sem que dor e função acompanhem | 82 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
+| 2026-12-12 | IA na fisioterapia para lombalgia: inovação pode apoiar, mas ainda não demonstrou benefício adicional claro | 84 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
