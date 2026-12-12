@@ -2,6 +2,8 @@
 
 | Data | Candidata | Motivo |
 |---|---|---|
+| 2026-12-12 | Dor lombar crônica: “qual a melhor conduta?” | Discussão de 24/10 já usada na seleção de 28/10, fora da janela prioritária e sem confirmação pública independente recente; não repetir eixo já priorizado. |
+| 2026-12-12 | Dor crônica com múltiplas tentativas anteriores | Discussão de 08/11/2023 fora da janela máxima de 90 dias, com conteúdo sensível e recomendações anedóticas; não constitui sinal atual nem pauta segura. |
 | 2026-12-09 | Dor nas costas associada a longas horas sentado para estudar | Pergunta pública recente, porém situacional/possível sobrecarga postural, sem trajetória persistente, tentativas frustradas ou confirmação independente; não converter em lista de exercícios, ergonomia ou conduta individual. |
 | 2026-12-09 | Dor torácica/dorsal com sintomas associados | Relato individual com dor no peito, dormência e falta de ar; potencialmente grave e heterogêneo. Excluído do radar editorial: não induzir hipótese diagnóstica ou marketing a partir desse quadro. |
 | 2026-12-09 | Dor persistente na rotina de dezembro | Matéria editorial, não pergunta espontânea nem evidência de recorrência pública; sobrepõe-se ao eixo de lombar já selecionado. Pode servir apenas como contexto editorial, com revisão médico-científica. |
