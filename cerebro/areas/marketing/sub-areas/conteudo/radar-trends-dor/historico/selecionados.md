@@ -38,3 +38,6 @@
 | 2026-12-06 | Ablação do nervo basivertebral: seleção rigorosa, não promessa para toda lombalgia | 84 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
 | 2026-12-09 | App para lombalgia: qualidade de vida pode mudar sem que dor e função acompanhem | 82 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
 | 2026-12-12 | IA na fisioterapia para lombalgia: inovação pode apoiar, mas ainda não demonstrou benefício adicional claro | 84 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
+| 2026-12-15 | Palmilhas para artrose do mediopé: solução simples também precisa provar benefício | 91 | Investigação antes da conduta | Aguardar revisão médica/editorial |
+| 2026-12-15 | Redução de opioides: suporte digital não substitui plano, vínculo e acompanhamento | 90 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
+| 2026-12-15 | Ombro congelado: diferença técnica não encerra a conversa sobre função e indicação | 84 | Autonomia na vida real | Aguardar revisão médica/editorial |

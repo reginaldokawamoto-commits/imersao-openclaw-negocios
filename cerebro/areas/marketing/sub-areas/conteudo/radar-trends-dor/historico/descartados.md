@@ -53,3 +53,6 @@
 | 2026-12-12 | HeLP integrado à fisioterapia para lombalgia | Avaliação de processo/métodos mistos de programa já estudado; sem novo resultado de eficácia no ciclo. |
 | 2026-12-12 | Vídeo educativo breve para crenças sobre lombalgia | Ensaio exploratório em 50 trabalhadores saudáveis; mudou crenças imediatamente, mas não comportamento de levantamento nem movimento da coluna; não é população com dor. |
 | 2026-12-12 | Campos magnéticos estáticos em enxaqueca | Atualização de registro de ensaio em curso, sem resultados de eficácia ou segurança. |
+| 2026-12-15 | KCNQ4 e agonista para dor visceral | Estudo mecanístico em animais e composto pré-clínico; não há evidência clínica de eficácia ou segurança. |
+| 2026-12-15 | Inibidor de NLRP3 para dor neuropática | Resultado em camundongos/células, sem demonstração em humanos; não é tratamento disponível. |
+| 2026-12-15 | Hidrogel intradiscal para lombalgia discogênica | Coorte de braço único publicada on-line em maio; sem fato científico novo na janela nem eficácia comparativa. |
