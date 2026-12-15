@@ -2,6 +2,10 @@
 
 | Data | Candidata | Motivo |
 |---|---|---|
+| 2026-12-15 | Dor crônica e discrepância entre relato e exames | Entrevista editorial de 11/12, não pergunta espontânea nem recorrência pública de pacientes; pode informar linguagem após revisão médico-científica, mas não sustenta pauta nova. |
+| 2026-12-15 | Dor de cabeça forte há três dias | Fonte única e potencialmente aguda, com questão de segurança clínica; não converter em marketing, diagnóstico ou automanejo. |
+| 2026-12-15 | Quando investigar dor de cabeça / enxaqueca | Materiais editoriais de 09 e 14/12, sem pergunta espontânea ou recorrência independente; sobrepõem-se ao eixo de enxaqueca já selecionado. |
+| 2026-12-15 | Fibromialgia, acesso e cuidado multiprofissional | Debate de política pública, não dúvida espontânea de paciente; repete o eixo de dor difusa/fadiga já selecionado. |
 | 2026-12-12 | Dor lombar crônica: “qual a melhor conduta?” | Discussão de 24/10 já usada na seleção de 28/10, fora da janela prioritária e sem confirmação pública independente recente; não repetir eixo já priorizado. |
 | 2026-12-12 | Dor crônica com múltiplas tentativas anteriores | Discussão de 08/11/2023 fora da janela máxima de 90 dias, com conteúdo sensível e recomendações anedóticas; não constitui sinal atual nem pauta segura. |
 | 2026-12-09 | Dor nas costas associada a longas horas sentado para estudar | Pergunta pública recente, porém situacional/possível sobrecarga postural, sem trajetória persistente, tentativas frustradas ou confirmação independente; não converter em lista de exercícios, ergonomia ou conduta individual. |
