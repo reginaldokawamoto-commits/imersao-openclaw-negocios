@@ -2,6 +2,10 @@
 
 | Data | Candidata | Motivo |
 |---|---|---|
+| 2026-12-16 | Dor crônica e discrepância entre relato e exames | Entrevista editorial de 11/12, não pergunta espontânea nem recorrência pública de pacientes; pode informar linguagem após revisão médico-científica, mas não sustenta pauta nova. |
+| 2026-12-16 | Dor crônica na coluna e impacto em outras regiões | Matéria editorial de 13/12, sem pergunta espontânea ou recorrência independente; sobrepõe-se ao eixo lombar já selecionado e não deve induzir autodiagnóstico. |
+| 2026-12-16 | Dor crônica: definição e tratamento | Artigo educativo/promocional de profissional, não prova de demanda espontânea nem de recorrência pública. |
+| 2026-12-16 | Novo protocolo público para dor crônica | Documento institucional, não dúvida de paciente; não permite inferir demanda de público particular. |
 | 2026-12-15 | Dor crônica e discrepância entre relato e exames | Entrevista editorial de 11/12, não pergunta espontânea nem recorrência pública de pacientes; pode informar linguagem após revisão médico-científica, mas não sustenta pauta nova. |
 | 2026-12-15 | Dor de cabeça forte há três dias | Fonte única e potencialmente aguda, com questão de segurança clínica; não converter em marketing, diagnóstico ou automanejo. |
 | 2026-12-15 | Quando investigar dor de cabeça / enxaqueca | Materiais editoriais de 09 e 14/12, sem pergunta espontânea ou recorrência independente; sobrepõem-se ao eixo de enxaqueca já selecionado. |
