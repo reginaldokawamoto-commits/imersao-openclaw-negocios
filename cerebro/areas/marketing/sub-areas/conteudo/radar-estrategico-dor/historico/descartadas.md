@@ -2,6 +2,11 @@
 
 | Data | Candidata | Motivo |
 |---|---|---|
+| 2026-12-18 | Ultrassom cerebral como possível tratamento para dor crônica | Notícia sobre estudo experimental de 17/12; não é pergunta espontânea nem evidência de demanda recorrente. Não converter em expectativa ou promessa terapêutica. |
+| 2026-12-18 | Quando dor persistente se torna dor crônica | Entrevista editorial de 11/12, não pergunta espontânea nem recorrência pública de pacientes; pode informar linguagem após revisão médico-científica, mas não sustenta pauta nova. |
+| 2026-12-18 | Dor na coluna que persiste | Matéria editorial de 02/12, sem pergunta espontânea ou confirmação independente; sobrepõe-se ao eixo lombar já selecionado. |
+| 2026-12-18 | Dor crônica, impactos de rotina e acesso a cuidado | Artigo editorial de 13/12, não pergunta pública; repete eixo de impacto funcional selecionado em 31/10. |
+| 2026-12-18 | Fibromialgia em discussão no Reddit | Resultado de 2025, fora das janelas de 30/90 dias, sem pergunta recente verificável e com linguagem estigmatizante; excluído do radar editorial. |
 | 2026-12-16 | Dor crônica e discrepância entre relato e exames | Entrevista editorial de 11/12, não pergunta espontânea nem recorrência pública de pacientes; pode informar linguagem após revisão médico-científica, mas não sustenta pauta nova. |
 | 2026-12-16 | Dor crônica na coluna e impacto em outras regiões | Matéria editorial de 13/12, sem pergunta espontânea ou recorrência independente; sobrepõe-se ao eixo lombar já selecionado e não deve induzir autodiagnóstico. |
 | 2026-12-16 | Dor crônica: definição e tratamento | Artigo educativo/promocional de profissional, não prova de demanda espontânea nem de recorrência pública. |
