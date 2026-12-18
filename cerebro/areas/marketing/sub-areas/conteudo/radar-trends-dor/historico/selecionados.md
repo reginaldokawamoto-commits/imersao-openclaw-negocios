@@ -41,3 +41,5 @@
 | 2026-12-15 | Palmilhas para artrose do mediopé: solução simples também precisa provar benefício | 91 | Investigação antes da conduta | Aguardar revisão médica/editorial |
 | 2026-12-15 | Redução de opioides: suporte digital não substitui plano, vínculo e acompanhamento | 90 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
 | 2026-12-15 | Ombro congelado: diferença técnica não encerra a conversa sobre função e indicação | 84 | Autonomia na vida real | Aguardar revisão médica/editorial |
+| 2026-12-18 | Dor “refratária”: persistência pede revisão da trajetória antes de escalada | 91 | Investigação antes da conduta | Aguardar revisão médica/editorial |
+| 2026-12-18 | Diário de enxaqueca: dado longitudinal pode qualificar a consulta, sem substituir o plano | 86 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |

@@ -56,3 +56,6 @@
 | 2026-12-15 | KCNQ4 e agonista para dor visceral | Estudo mecanístico em animais e composto pré-clínico; não há evidência clínica de eficácia ou segurança. |
 | 2026-12-15 | Inibidor de NLRP3 para dor neuropática | Resultado em camundongos/células, sem demonstração em humanos; não é tratamento disponível. |
 | 2026-12-15 | Hidrogel intradiscal para lombalgia discogênica | Coorte de braço único publicada on-line em maio; sem fato científico novo na janela nem eficácia comparativa. |
+| 2026-12-18 | Modulação não invasiva do nervo vago para dor neuropática ligada ao herpes-zóster | Racional mecanístico e estrutura de ensaio, sem resultado clínico de eficácia ou segurança. |
+| 2026-12-18 | Dor neuropática e insônia em trabalhadores coreanos | Associação transversal com classificação por questionário; não estabelece causalidade e repete pauta dor–sono sem evolução editorial suficiente. |
+| 2026-12-18 | Prescrição social na dor crônica | Texto de debate/opinião, sem dado primário novo para pauta clínica pública neste ciclo. |
