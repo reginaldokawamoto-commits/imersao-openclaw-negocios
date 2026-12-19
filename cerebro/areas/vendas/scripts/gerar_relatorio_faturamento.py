@@ -19,6 +19,36 @@ ROOT = Path(__file__).resolve().parents[3]
 LANCAMENTOS = ROOT / "areas/vendas/financeiro/lancamentos.csv"
 TZ = ZoneInfo("America/Sao_Paulo")
 RECEIPT_STATUSES = {"pago", "pagamento parcial"}
+TEAM_MEMBERS = ("Paola", "Tamires")
+
+
+def production_bucket(category: str) -> str:
+    """Normaliza categorias financeiras para a visão comercial da equipe."""
+    value = (category or "").strip().lower()
+    if "bloqueio" in value:
+        return "Bloqueios"
+    if "procedimento" in value:
+        return "Procedimentos"
+    if "acompanhamento" in value or "programa" in value:
+        return "Programas"
+    if "consulta" in value:
+        return "Consultas"
+    return "Outros"
+
+
+def team_production(paid):
+    """Retorna quantidade e valor recebido por responsável comercial."""
+    production = {
+        member: defaultdict(lambda: [0, Decimal()]) for member in TEAM_MEMBERS
+    }
+    for _, amount, row in paid:
+        responsible = (row.get("responsavel") or "").strip().lower()
+        member = next((name for name in TEAM_MEMBERS if name.lower() in responsible), None)
+        if member:
+            bucket = production_bucket(row.get("categoria") or "")
+            production[member][bucket][0] += 1
+            production[member][bucket][1] += amount
+    return production
 
 
 def money(value: Decimal) -> str:
@@ -65,6 +95,17 @@ def period_report(rows, start, end, title):
     lines += [f"- {category}: {money(amount)}" for category, amount in sorted(by_category.items())] or ["- Sem lançamentos pagos."]
     lines += ["", "## Por forma de pagamento"]
     lines += [f"- {method}: {money(amount)}" for method, amount in sorted(by_method.items())] or ["- Sem lançamentos pagos."]
+    lines += ["", "## Produção comercial — Paola e Tamires"]
+    production = team_production(paid)
+    buckets = ("Consultas", "Programas", "Bloqueios", "Procedimentos")
+    for member in TEAM_MEMBERS:
+        details = "; ".join(
+            f"{bucket}: {production[member][bucket][0]} ({money(production[member][bucket][1])})"
+            for bucket in buckets
+        )
+        total_count = sum(production[member][bucket][0] for bucket in production[member])
+        total_value = sum((production[member][bucket][1] for bucket in production[member]), Decimal())
+        lines.append(f"- **{member}:** {details}. Total: {total_count} recebimentos ({money(total_value)}).")
     return "\n".join(lines)
 
 
