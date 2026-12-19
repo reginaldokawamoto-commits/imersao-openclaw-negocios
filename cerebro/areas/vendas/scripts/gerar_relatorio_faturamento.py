@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Gera visoes semanal, mensal e historica a partir do livro de lancamentos."""
+"""Gera visões de recebimentos a partir do livro de lançamentos.
+
+Regra financeira: valores com status ``Pago`` ou ``Pagamento parcial`` entram
+no mês da data do recebimento. O status parcial somente informa que resta saldo
+do mesmo acordo; não posterga nem exclui o valor já efetivamente recebido.
+"""
 
 import argparse
 import csv
