@@ -59,3 +59,6 @@
 | 2026-12-18 | Modulação não invasiva do nervo vago para dor neuropática ligada ao herpes-zóster | Racional mecanístico e estrutura de ensaio, sem resultado clínico de eficácia ou segurança. |
 | 2026-12-18 | Dor neuropática e insônia em trabalhadores coreanos | Associação transversal com classificação por questionário; não estabelece causalidade e repete pauta dor–sono sem evolução editorial suficiente. |
 | 2026-12-18 | Prescrição social na dor crônica | Texto de debate/opinião, sem dado primário novo para pauta clínica pública neste ciclo. |
+| 2026-12-19 | Acupuntura em pontos-gatilho para lombalgia crônica | Ensaio de 20 pessoas, sessão única e efeitos imediatos em medidas sensoriais; não sustenta recomendação clínica nem pauta de técnica isolada. |
+| 2026-12-19 | Toxina botulínica por microagulha cosmética para neuralgia do trigêmeo | Compara modo de aplicação sem estabelecer nova indicação; alto risco de publicidade de procedimento. |
+| 2026-12-19 | Moduladores Nav1.7/FGF13 e outros achados pré-clínicos | Mecanismos e resultados pré-clínicos não demonstram benefício ou segurança em pessoas. |

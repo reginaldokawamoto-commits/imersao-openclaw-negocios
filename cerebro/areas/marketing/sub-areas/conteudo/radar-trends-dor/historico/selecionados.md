@@ -43,3 +43,6 @@
 | 2026-12-15 | Ombro congelado: diferença técnica não encerra a conversa sobre função e indicação | 84 | Autonomia na vida real | Aguardar revisão médica/editorial |
 | 2026-12-18 | Dor “refratária”: persistência pede revisão da trajetória antes de escalada | 91 | Investigação antes da conduta | Aguardar revisão médica/editorial |
 | 2026-12-18 | Diário de enxaqueca: dado longitudinal pode qualificar a consulta, sem substituir o plano | 86 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
+| 2026-12-19 | Dor cervical: benefício de curto prazo não transforma terapia manual em solução isolada | 92 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
+| 2026-12-19 | Ressonância de joelho: investigar bem não significa pedir mais imagem para todos | 90 | Investigação antes da conduta | Aguardar revisão médica/editorial |
+| 2026-12-19 | Artrose e aparelhos: diretriz recente reforça que recurso pode compor, mas não substituir, a reabilitação | 87 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
