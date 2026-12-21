@@ -62,3 +62,6 @@
 | 2026-12-19 | Acupuntura em pontos-gatilho para lombalgia crônica | Ensaio de 20 pessoas, sessão única e efeitos imediatos em medidas sensoriais; não sustenta recomendação clínica nem pauta de técnica isolada. |
 | 2026-12-19 | Toxina botulínica por microagulha cosmética para neuralgia do trigêmeo | Compara modo de aplicação sem estabelecer nova indicação; alto risco de publicidade de procedimento. |
 | 2026-12-19 | Moduladores Nav1.7/FGF13 e outros achados pré-clínicos | Mecanismos e resultados pré-clínicos não demonstram benefício ou segurança em pessoas. |
+| 2026-12-21 | Dry needling para dor miofascial cervical | Ensaio de sessão única, seguimento de 24 horas e diferença de dor menor que um ponto em escala 0–10; não sustenta pauta de técnica isolada. |
+| 2026-12-21 | fMRI na lombalgia crônica | Revisão heterogênea de neuroimagem; não cria teste diagnóstico nem explicação individual e repete linha já coberta. |
+| 2026-12-21 | Experiência de polineuropatia dolorosa distal | Estudo qualitativo voltado a desfechos de pesquisa, com vínculo de indústria e sem novo dado terapêutico para pauta pública atual. |

@@ -46,3 +46,6 @@
 | 2026-12-19 | Dor cervical: benefício de curto prazo não transforma terapia manual em solução isolada | 92 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
 | 2026-12-19 | Ressonância de joelho: investigar bem não significa pedir mais imagem para todos | 90 | Investigação antes da conduta | Aguardar revisão médica/editorial |
 | 2026-12-19 | Artrose e aparelhos: diretriz recente reforça que recurso pode compor, mas não substituir, a reabilitação | 87 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
+| 2026-12-21 | Decisão compartilhada: participação não é um perfil fixo do paciente | 88 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
+| 2026-12-21 | Flexibilidade psicológica em dor crônica: processo promissor, não explicação única | 86 | Investigação antes da conduta | Aguardar revisão médica/editorial |
+| 2026-12-21 | Ritmo circadiano e cefaleias: observar padrões sem vender “cronoterapia” | 82 | Investigação antes da conduta | Aguardar revisão médica/editorial |
