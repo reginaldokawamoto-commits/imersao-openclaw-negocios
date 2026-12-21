@@ -2,6 +2,11 @@
 
 | Data | Candidata | Motivo |
 |---|---|---|
+| 2026-12-21 | Dor há mais de três meses: quando deixa de ser algo para “se acostumar”? | Conteúdo jornalístico de 16/12, não pergunta espontânea nem recorrência independente; o enquadramento temporal e a não normalização da dor já constam do território/histórico. |
+| 2026-12-21 | Dor crônica sem diagnóstico fechado | Artigo autoral/promocional de 14/12, não pergunta pública espontânea nem confirmação independente de demanda; pode informar linguagem sobre investigação apenas após revisão médico-científica. |
+| 2026-12-21 | Dor não explicada pelo exame | Entrevista editorial de 11/12, não pergunta espontânea nem recorrência pública independente; já acompanhada no ciclo de 18/12. |
+| 2026-12-21 | Ultrassom cerebral como possível tratamento para dor crônica | Notícia de pesquisa experimental de 17/12; não é pergunta de paciente nem demonstra demanda recorrente. Não criar expectativa ou promessa terapêutica. |
+| 2026-12-21 | Fibromialgia em discussão no Reddit | Resultado de 08/04 fora das janelas de 30/90 dias, sem pergunta recente verificável e com linguagem estigmatizante; excluído do radar editorial. |
 | 2026-12-18 | Ultrassom cerebral como possível tratamento para dor crônica | Notícia sobre estudo experimental de 17/12; não é pergunta espontânea nem evidência de demanda recorrente. Não converter em expectativa ou promessa terapêutica. |
 | 2026-12-18 | Quando dor persistente se torna dor crônica | Entrevista editorial de 11/12, não pergunta espontânea nem recorrência pública de pacientes; pode informar linguagem após revisão médico-científica, mas não sustenta pauta nova. |
 | 2026-12-18 | Dor na coluna que persiste | Matéria editorial de 02/12, sem pergunta espontânea ou confirmação independente; sobrepõe-se ao eixo lombar já selecionado. |
