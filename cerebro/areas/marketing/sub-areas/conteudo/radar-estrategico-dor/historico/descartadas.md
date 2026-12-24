@@ -2,6 +2,9 @@
 
 | Data | Candidata | Motivo |
 |---|---|---|
+| 2026-12-24 | Perguntas sobre diagnóstico, sono, rotina e tratamento em conversa sobre fibromialgia | AMA público de 05/12, já monitorado no ciclo de 06/12; conversa única, sem confirmação independente e com comentários anedóticos/estigmatizantes que não devem pautar comunicação médica. |
+| 2026-12-24 | Enxaqueca que persiste apesar de tentativas de cuidado | Pergunta pública individual de 17/12, sem confirmação independente de recorrência; sobrepõe-se ao eixo de enxaqueca selecionado em 28/10 e inclui aconselhamento não verificado nos comentários. |
+| 2026-12-24 | Fim de ano e aumento de crises de enxaqueca | Conteúdo institucional educativo, não dúvida espontânea nem evidência de recorrência pública; pode servir apenas como contexto editorial sob revisão médico-científica. |
 | 2026-12-21 | Dor há mais de três meses: quando deixa de ser algo para “se acostumar”? | Conteúdo jornalístico de 16/12, não pergunta espontânea nem recorrência independente; o enquadramento temporal e a não normalização da dor já constam do território/histórico. |
 | 2026-12-21 | Dor crônica sem diagnóstico fechado | Artigo autoral/promocional de 14/12, não pergunta pública espontânea nem confirmação independente de demanda; pode informar linguagem sobre investigação apenas após revisão médico-científica. |
 | 2026-12-21 | Dor não explicada pelo exame | Entrevista editorial de 11/12, não pergunta espontânea nem recorrência pública independente; já acompanhada no ciclo de 18/12. |
