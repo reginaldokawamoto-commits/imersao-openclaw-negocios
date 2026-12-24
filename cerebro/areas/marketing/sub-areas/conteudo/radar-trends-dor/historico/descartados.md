@@ -65,3 +65,6 @@
 | 2026-12-21 | Dry needling para dor miofascial cervical | Ensaio de sessão única, seguimento de 24 horas e diferença de dor menor que um ponto em escala 0–10; não sustenta pauta de técnica isolada. |
 | 2026-12-21 | fMRI na lombalgia crônica | Revisão heterogênea de neuroimagem; não cria teste diagnóstico nem explicação individual e repete linha já coberta. |
 | 2026-12-21 | Experiência de polineuropatia dolorosa distal | Estudo qualitativo voltado a desfechos de pesquisa, com vínculo de indústria e sem novo dado terapêutico para pauta pública atual. |
+| 2026-12-24 | Estimulação do nervo vago na artrose | Revisão narrativa; potencial sem eficácia clínica estabelecida e repetição da linha de tecnologias iniciais. |
+| 2026-12-24 | Dor musculoesquelética amplificada e disfunção menstrual em adolescentes | Coorte retrospectiva pediátrica muito específica; associação não transfere diretamente à persona adulta. |
+| 2026-12-24 | Dexmedetomidina intrapleural após cirurgia torácica | Ensaio pequeno, perioperatório e de curta duração; aplicabilidade editorial local limitada. |

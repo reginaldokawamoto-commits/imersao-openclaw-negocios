@@ -49,3 +49,6 @@
 | 2026-12-21 | Decisão compartilhada: participação não é um perfil fixo do paciente | 88 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
 | 2026-12-21 | Flexibilidade psicológica em dor crônica: processo promissor, não explicação única | 86 | Investigação antes da conduta | Aguardar revisão médica/editorial |
 | 2026-12-21 | Ritmo circadiano e cefaleias: observar padrões sem vender “cronoterapia” | 82 | Investigação antes da conduta | Aguardar revisão médica/editorial |
+| 2026-12-24 | Suporte digital para lombalgia: alcance não substitui cuidado sustentado | 88 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
+| 2026-12-24 | Ultrassom na dor pélvica persistente: exame organiza, mas não responde sozinho | 90 | Investigação antes da conduta | Aguardar revisão médica/editorial |
+| 2026-12-24 | Radiofrequência lombar e multifídio: racional anatômico não é benefício comprovado | 92 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
