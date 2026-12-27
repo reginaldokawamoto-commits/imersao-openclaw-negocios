@@ -1,6 +1,10 @@
 # Histórico de candidatas descartadas
 
 | Data | Candidata | Motivo |
+| 2026-12-27 | Enxaqueca frequente apesar de acompanhamento e tentativas anteriores | Relato público individual de 17/12, sem confirmação independente nova; repete o eixo de enxaqueca selecionado em 28/10 e os comentários contêm recomendações anedóticas. |
+| 2026-12-27 | Fibromialgia: dúvidas sobre diagnóstico, sono, crises e rotina | AMA de 05/12 já monitorado, fonte única sem recorrência independente; contém recomendações anedóticas e trechos estigmatizantes que não devem pautar comunicação médica. |
+| 2026-12-27 | Dor persistente e ausência de explicação completa em exames | Entrevista editorial de 11/12, não pergunta espontânea nem recorrência pública; já monitorada nos ciclos de 15 a 21/12. |
+| 2026-12-27 | Dor crônica na coluna e adaptação de movimentos | Vídeo editorial de 11/12, não dúvida espontânea nem prova de recorrência; sobrepõe-se ao eixo lombar selecionado em 28/10. |
 |---|---|---|
 | 2026-12-24 | Perguntas sobre diagnóstico, sono, rotina e tratamento em conversa sobre fibromialgia | AMA público de 05/12, já monitorado no ciclo de 06/12; conversa única, sem confirmação independente e com comentários anedóticos/estigmatizantes que não devem pautar comunicação médica. |
 | 2026-12-24 | Enxaqueca que persiste apesar de tentativas de cuidado | Pergunta pública individual de 17/12, sem confirmação independente de recorrência; sobrepõe-se ao eixo de enxaqueca selecionado em 28/10 e inclui aconselhamento não verificado nos comentários. |
