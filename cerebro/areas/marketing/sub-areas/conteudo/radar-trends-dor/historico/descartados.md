@@ -68,3 +68,6 @@
 | 2026-12-24 | Estimulação do nervo vago na artrose | Revisão narrativa; potencial sem eficácia clínica estabelecida e repetição da linha de tecnologias iniciais. |
 | 2026-12-24 | Dor musculoesquelética amplificada e disfunção menstrual em adolescentes | Coorte retrospectiva pediátrica muito específica; associação não transfere diretamente à persona adulta. |
 | 2026-12-24 | Dexmedetomidina intrapleural após cirurgia torácica | Ensaio pequeno, perioperatório e de curta duração; aplicabilidade editorial local limitada. |
+| 2026-12-27 | Estimulação medular de 10 kHz em neuropatia diabética dolorosa | Estudo prospectivo sem controle, de centro único e com 11 participantes; não demonstra efeito modificador da doença nem base para pauta de procedimento. |
+| 2026-12-27 | Radiofrequência pulsada do nervo escapular dorsal | Série de casos sem comparador; não sustenta eficácia, segurança comparativa ou promoção de técnica. |
+| 2026-12-27 | Ultrassom focal de baixa intensidade em comportamento semelhante à enxaqueca | Estudo em camundongos; não transfere eficácia ou segurança para pessoas. |

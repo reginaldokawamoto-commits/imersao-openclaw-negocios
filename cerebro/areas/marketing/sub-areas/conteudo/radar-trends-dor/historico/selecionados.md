@@ -52,3 +52,4 @@
 | 2026-12-24 | Suporte digital para lombalgia: alcance não substitui cuidado sustentado | 88 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
 | 2026-12-24 | Ultrassom na dor pélvica persistente: exame organiza, mas não responde sozinho | 90 | Investigação antes da conduta | Aguardar revisão médica/editorial |
 | 2026-12-24 | Radiofrequência lombar e multifídio: racional anatômico não é benefício comprovado | 92 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
+| 2026-12-27 | Aloinjerto intradiscal: 12 meses de seguimento não transformam procedimento em resposta para toda lombalgia | 82 | Plano de Cuidado como estratégia | Aguardar revisão médica/editorial |
